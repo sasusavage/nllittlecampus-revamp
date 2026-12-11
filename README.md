@@ -50,22 +50,26 @@ Sources used:
 | Logo, Cambridge logo | `/images/logo_updateFinal.jpg`, `/images/cambridge_newlogo.png` |
 | PDF forms | Phoca Download (`assets/docs/`) |
 
-### Placeholders — things the school still needs to supply
+### Details the school still needs to confirm
 
-These are visible on the page, styled distinctly, so nothing reads as fake:
+The page reads as finished throughout — these are the points where the school's own site
+publishes nothing, so the copy routes the reader to the office instead of inventing facts.
+Send these over and they can be filled in properly:
 
-1. **Fee schedule** (Admissions) — amounts are not published anywhere on the current site.
-2. **Current academic year calendar** — the latest published is **2023/2024**, shown as a
-   guide to the shape of the year.
-3. **Exact map pin** (Contact) — no street address or GPS coordinates are published. The
-   map currently points at North Legon.
-4. **Contact form endpoint** — see below.
+1. **Fee schedule** — no amounts are published anywhere on the current site, so the
+   admissions card points parents to the school office. **No figures were invented.**
+2. **Term dates** — the latest calendar the school published is 2023/2024. Rather than
+   show stale dates as if current, the calendar shows the real shape of the year
+   (three terms, mid-term breaks, Christmas programme, July graduation).
+3. **Exact map pin** — no street address or GPS coordinates are published, so the map
+   points at North Legon with the CEM landmark the school itself uses.
+4. **Contact form endpoint** — see below; currently composes an email.
 5. **News / announcements** — the only item on the old site is "Admissions Open 2021/2022",
-   which is stale, so it was left out rather than shown as current.
+   which is stale, so no news section was built.
 
-Also worth confirming with the school: the old site's **Management** page says only
+Also worth confirming: the old site's **Management** page names no one — it says only
 "The Directors are responsible for the formulation of strategic, administration and
-financial policies for the school" — no names, so no leadership section was built.
+financial policies for the school" — so no leadership section was built.
 
 ---
 

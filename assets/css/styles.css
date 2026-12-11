@@ -264,12 +264,11 @@ button{font:inherit}
   font-size:.9rem;background:#fff7ed;border-left:3px solid var(--brand);border-radius:0 8px 8px 0;
   padding:.85rem 1rem;color:var(--ink-2);margin:1.2rem 0 0;
 }
-.placeholder{
-  font-size:.9rem;background:#f6f4ff;border:1px dashed #b9b0e8;border-radius:10px;
-  padding:.9rem 1.05rem;color:#4b4370;margin:1.2rem 0 0;
+.adm-foot{
+  font-size:.93rem;color:var(--body);margin:1.2rem 0 0;padding-top:1.1rem;
+  border-top:1px solid var(--line);
 }
-.placeholder strong{color:#352e5c}
-.placeholder-wide{margin:0 0 2.5rem;max-width:62rem}
+.section-note{font-size:1.02rem;color:var(--muted);margin:0 0 2.5rem;max-width:56rem}
 
 .dl-list{list-style:none;padding:0;margin:0 0 1.6rem}
 .dl-list li{margin-bottom:.6rem}
@@ -406,8 +405,7 @@ button{font:inherit}
 .form-note strong{color:rgba(255,255,255,.8)}
 .map-embed{border-radius:12px;overflow:hidden;border:1px solid rgba(255,255,255,.14);background:#222;aspect-ratio:16/9}
 .map-embed iframe{width:100%;height:100%;display:block;filter:grayscale(.2)}
-.map-card .placeholder{background:rgba(255,255,255,.07);border-color:rgba(255,255,255,.25);color:rgba(255,255,255,.72)}
-.map-card .placeholder strong{color:#fff}
+.map-note{font-size:.92rem;color:rgba(255,255,255,.62);margin:1.1rem 0 0;line-height:1.6}
 
 /* ---------- footer ---------- */
 .site-footer{background:#0e0b09;color:rgba(255,255,255,.62);padding:4rem 0 0;font-size:.94rem}
