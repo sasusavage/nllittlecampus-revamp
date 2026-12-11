@@ -140,7 +140,7 @@ python3 -m http.server 8000
 
 ## Deployment
 
-Deployed on Vercel as a static site. `vercel.json` adds HSTS, `X-Content-Type-Options`,
+Deployed on Vercel as a static site at https://nllittlecampus-revamp.vercel.app. `vercel.json` adds HSTS, `X-Content-Type-Options`,
 `X-Frame-Options`, `Referrer-Policy`, `Permissions-Policy` and immutable caching for
 `/assets/*`.
 
